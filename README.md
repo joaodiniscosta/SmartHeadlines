@@ -23,8 +23,8 @@
 1. **Clone the repository**
 
    ```bash
-   git clone [https://github.com/joaodiniscosta/smart-headlines.git](https://github.com/joaodiniscosta/smart-headlines.git)
-   cd smart-headlines
+   git clone https://github.com/joaodiniscosta/SmartHeadlines.git
+   cd SmartHeadlines
    ```
 
 2. **Create a Virtual Environment**
